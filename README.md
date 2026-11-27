@@ -4,7 +4,8 @@ Compact RGB-only encoders for online action detection, distilled from the
 original TeSTra appearance and motion feature extractors.
 
 - [Pretrained checkpoints and model card on Hugging Face](https://huggingface.co/elnmax/kd-oad-encoders)
-- Paper: forthcoming
+- Paper: Rybka, Roman B., Vladislav E. Latalin, Maksim S. Skorokhodov, Ivan A. Moloshnikov, Artem V. Gryaznov, Alexander G. Sboev, and Vyacheslav A. Ilyin. 2026. "Distillation of Compact Encoders for Online Action Detection" Technologies 14, no. 12: 796. https://doi.org/10.3390/technologies14120796
+
 
 The student encoder is based on X3D XS and accepts RGB frames only. TeSTra is
 used as the online detection head. The repository includes preprocessing,
@@ -180,7 +181,20 @@ directory.
 
 ## Citation
 
-Citation details will be added after the paper is published.
+```bibtex
+@article{technologies14120796,
+AUTHOR = {Rybka, Roman B. and Latalin, Vladislav E. and Skorokhodov, Maksim S. and Moloshnikov, Ivan A. and Gryaznov, Artem V. and Sboev, Alexander G. and Ilyin, Vyacheslav A.},
+TITLE = {Distillation of Compact Encoders for Online Action Detection},
+JOURNAL = {Technologies},
+VOLUME = {14},
+YEAR = {2026},
+NUMBER = {12},
+ARTICLE-NUMBER = {796},
+URL = {https://www.mdpi.com/2227-7080/14/12/796},
+ISSN = {2227-7080},
+DOI = {10.3390/technologies14120796}
+}
+```
 
 ## License
 
